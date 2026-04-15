@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-to-Lead TAAK</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="brand">
+            <strong>TAAK</strong>
+            <span>Web-to-Lead</span>
+        </div>
+    </header>
+
+    <main class="page-layout">
+        <section class="form-panel" aria-labelledby="lead-form-title">
+            <h2 id="lead-form-title">Dados do Lead</h2>
+            <form class="lead-form" action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dak00000qTaa1" method="POST">
+                <input type="hidden" name="oid" value="00Dak00000qTaa1">
+                <input type="hidden" name="retURL" value="https://seudominio.com/obrigado">
+
+                <fieldset>
+                    <legend>Informações do Lead</legend>
+
+                    <div class="field-group">
+                        <label for="first_name">Primeiro Nome</label>
+                        <input id="first_name" name="first_name" type="text" maxlength="40" placeholder="Digite o primeiro nome" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="last_name" class="required">Sobrenome</label>
+                        <input id="last_name" name="last_name" type="text" required maxlength="80" placeholder="Digite o sobrenome" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" maxlength="80" placeholder="Digite o email" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="company" class="required">Empresa</label>
+                        <input id="company" name="company" type="text" required maxlength="40" placeholder="Digite o nome da empresa" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="city">Cidade</label>
+                        <input id="city" name="city" type="text" maxlength="40" placeholder="Digite a cidade" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="state">Estado / Província</label>
+                        <input id="state" name="state" type="text" maxlength="20" placeholder="Digite o estado ou província" />
+                    </div>
+                </fieldset>
+
+                <div class="form-footer">
+                    <button type="submit">Enviar Lead</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
